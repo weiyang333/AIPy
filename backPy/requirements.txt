@@ -1,0 +1,6 @@
+django==3.2
+djangorestframework>=3.17
+PyJWT>=2.12
+requests>=2.32
+oss2>=2.19
+PyMySQL>=1.1

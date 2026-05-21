@@ -1,0 +1,16 @@
+:root {
+  --app-sidebar-width: 240px;
+  --app-primary: #409eff;
+  --app-text-secondary: #909399;
+}
+
+.app-page {
+  padding: 20px 24px;
+}
+
+.app-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}

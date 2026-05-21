@@ -1,0 +1,32 @@
+from django.urls import path
+from apps.views import auth_views, user_views, project_views, folder_views, case_views, ai_views, log_views, oss_views
+
+urlpatterns = [
+    path("auth/register", auth_views.register),
+    path("auth/login", auth_views.login),
+    path("auth/logout", auth_views.logout),
+    path("user/list", user_views.list_users),
+    path("project/list", project_views.list_projects),
+    path("project/create", project_views.create_project),
+    path("project/update", project_views.update_project),
+    path("project/delete/<str:project_id>", project_views.delete_project),
+    path("project/<str:project_id>", project_views.project_detail),
+    path("folder/tree", folder_views.folder_tree),
+    path("folder/create", folder_views.create_folder),
+    path("folder/<str:folder_id>", folder_views.folder_item),
+    path("case/list", case_views.list_cases),
+    path("case/create", case_views.create_case),
+    path("case/update", case_views.update_case),
+    path("case/import/template", case_views.import_template),
+    path("case/import", case_views.batch_import),
+    path("case/upload/xmind", case_views.upload_xmind),
+    path("case/<str:case_id>", case_views.case_item),
+    path("case/ai/chat", ai_views.ai_chat),
+    path("case/ai/chat/stream", ai_views.ai_chat_stream),
+    path("case/ai/sessions", ai_views.sessions_root),
+    path("case/ai/sessions/<str:session_id>", ai_views.session_detail),
+    path("case/ai/download", ai_views.download_xmind),
+    path("oss/upload", oss_views.upload_file),
+    path("oss/delete", oss_views.delete_file),
+    path("system/log/list", log_views.list_logs),
+]
